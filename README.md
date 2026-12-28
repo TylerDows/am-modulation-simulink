@@ -1,11 +1,11 @@
-# AM Modulation & Demodulation (EE 350 Homework 6)
+# AM Modulation & Demodulation
 
 Walkthrough and simulation artifacts for **amplitude modulation and coherent demodulation**, covering the frequency-domain shifting math, time-domain waveforms, and a **DSP System Toolbox FIR lowpass filter** configured for a sampling rate of `Fs = 2 MHz`.
 
 - **Included artifacts:**
   - `simulink/`: Simulink model file
   - `media/`: frequency domain sketches, block diagram, and filter parameter screenshot
-  - `media/waveforms`: scope captures from simulation
+  - `media/waveforms/`: scope captures from simulation
   - `docs/`: original PDF report submitted for class with detailed calculations, theory, and analysis
 
 ---
